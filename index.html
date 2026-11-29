@@ -3,45 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Alsafiq</title>
+    <title>Portofolio - [Nama Kamu]</title>
+
+    <!-- Google Fonts: Montserrat (judul) & Roboto (teks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <link rel="stylesheet" href="style.css">
-    <!-- header dan navigasi-->
+
+    <!--HEADER & NAVIGASI-->
     <header>
-        <h1>Portofolio</h1>
-        <nav>
-            <ul>
-                <li><a href="#hero">Beranda</a></li>
-                <li><a href="#about">Tentang Saya</a></li>
-                <li><a href="#skill">Skill</a></li>
-                <li><a href="#kontak">Kontak</a></li>
-            </ul>
-        </nav>
+        <h1>Portofolio Alsafiq</h1>
+        <div class="header-actions">
+            <nav>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#about">Tentang Saya</a></li>
+                    <li><a href="#skill">Skill</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="theme-toggle">🌙 Mode Gelap</button>
+        </div>
     </header>
 
-    <!--content-->
+    <!-- KONTEN UTAMA -->
     <main>
 
-        <!-- 2. Hero Section: Nama, Tagline, Foto Profil -->
+        <!-- Hero Section: Nama, Tagline, Foto Profil -->
         <section id="hero">
-            <img src="pfp takina.jpg" width="200" height="200">
-            <h2>Alsafiq Gazika Permana</h2>
-            <p>Mahasiswa Sistem Informasi UIN</p>
+            <img src="pfp takina.jpg" alt="Foto profil Alsafiq Gazika Permana]\" width="200" height="200">
+            <div>
+                <h2>Alsafiq Gazika</h2>
+                <p>Mahasiswa Sistem Informasi yang gabut belajar Web Development]</p>
+            </div>
         </section>
 
-        <!-- about-->
+        <!-- About Section -->
         <section id="about">
             <h2>Tentang Saya</h2>
             <p>
-               Seorang Mahasiswa Sistem Informasi UIN JAKARTA yang suka mencari tahu dan terobsesi dengan teknologi
+                Saya seorang mahasiswa yang sedang belajar pengembangan web.
+                Saya ingin memahami cara membangun website dari dasar dan terus
+                mengembangkan kemampuan lewat proyek-proyek kecil
             </p>
         </section>
 
-        <!--tabel skill-->
+        <!-- Tabel Skill -->
         <section id="skill">
             <h2>Skill</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
+            <table>
                 <thead>
                     <tr>
                         <th>No</th>
@@ -53,31 +68,31 @@
                     <tr>
                         <td>1</td>
                         <td>HTML</td>
-                        <td>Intermediate</td>
+                        <td><span class="level level-intermediate">Intermediate</span></td>
                     </tr>
                     <tr>
                         <td>2</td>
                         <td>CSS</td>
-                        <td>Basic</td>
+                        <td><span class="level level-basic">Basic</span></td>
                     </tr>
                     <tr>
                         <td>3</td>
                         <td>JavaScript</td>
-                        <td>Basic</td>
+                        <td><span class="level level-basic">Basic</span></td>
                     </tr>
                     <tr>
                         <td>4</td>
                         <td>Git &amp; GitHub</td>
-                        <td>Basic</td>
+                        <td><span class="level level-basic">Basic</span></td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
-        <!-- 5. Form Kontak -->
+        <!-- Form Kontak -->
         <section id="kontak">
             <h2>Hubungi Saya</h2>
-            <form action="#" method="post">
+            <form id="form-kontak" action="#" method="post">
                 <p>
                     <label for="nama">Nama:</label><br>
                     <input type="text" id="nama" name="nama" required>
@@ -94,16 +109,16 @@
                     <button type="submit">Submit</button>
                 </p>
             </form>
+            <p id="form-message" role="status"></p>
         </section>
 
     </main>
 
-    <!--footer-->
+    <!--FOOTER -->
     <footer>
-        <p>&copy; 2026 Alsafiq Gazika Permana.</p>
+        <p>&copy; 2026 [Nama Kamu]. Dibuat untuk tugas HITLAB.</p>
     </footer>
-    <script src="script.js"></script>
-    
 
+    <script src="script.js"></script>
 </body>
 </html>
