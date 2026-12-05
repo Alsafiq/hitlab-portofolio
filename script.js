@@ -1,8 +1,5 @@
-// =========================================================
-// script.js - Interaksi Portofolio Pribadi
-// =========================================================
 
-// ===== 1. Dark Mode Toggle =====
+//  Dark Mode Toggle
 const root = document.documentElement;
 const themeToggle = document.getElementById('theme-toggle');
 
@@ -34,7 +31,7 @@ themeToggle.addEventListener('click', () => {
 });
 
 
-// ===== 2. Form Handling =====
+//Form Handling
 const contactForm = document.getElementById('form-kontak');
 const formMessage = document.getElementById('form-message');
 
@@ -50,7 +47,7 @@ contactForm.addEventListener('submit', (event) => {
 });
 
 
-// ===== 3. Smooth Scroll =====
+//Smooth Scroll
 const navLinks = document.querySelectorAll('nav a[href^="#"]');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
