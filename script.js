@@ -66,7 +66,7 @@ navLinks.forEach((link) => {
 });
 
 
-// ===== 4. Web API: ambil data pengguna dengan fetch() =====
+// Web API: ambil data pengguna dengan fetch()
 const API_URL = 'https://jsonplaceholder.typicode.com/users';
 const MAX_CARDS = 6; // jumlah kartu yang ditampilkan (minimal 6)
 
